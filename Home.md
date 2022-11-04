@@ -4,4 +4,4 @@
 Nós somos a empresa que vai te ajudar no controle de elevadores.
 Lidando com isso da maneira mais rápida e eficaz.
 
-![image](https://user-images.githubusercontent.com/99925606/199859633-6a74486e-a3c1-4937-b2c5-c93ad23e7ab4.png)
+![image](https://user-images.githubusercontent.com/99925606/199859666-383882f4-6237-4cca-8f44-08950aab6e89.png)
