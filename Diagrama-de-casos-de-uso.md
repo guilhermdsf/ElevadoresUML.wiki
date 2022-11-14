@@ -22,8 +22,8 @@
 | Prioridades  |Essencial  |
 | Pré-Condição |  Passageiro estar na frente do elevador |
 | Pós-condição  |Passageiro chegar no andar solicitado   |
-| Ponto de Inclusão | |
-| Ponto de exclusão|   |
+| Ponto de Inclusão |-|
+| Ponto de exclusão|-|
 
 
 
@@ -35,9 +35,9 @@
 | Atores  | Passageiro  |
 | Prioridades  |normal  |
 | Pré-Condição |  Passageiro estar dentro do elevador |
-| Pós-condição  |   |
-| Ponto de Inclusão | |
-| Ponto de exclusão|   |
+| Pós-condição  | informar o controlador  |
+| Ponto de Inclusão |- |
+| Ponto de exclusão|  - |
 
 
 
@@ -47,9 +47,9 @@
 | Atores  | Passageiro  |
 | Prioridades  | |
 | Pré-Condição | Passageiro ser reconhecido pelo reconhecimento facial e ser considerado VIP(C007)  |
-| Pós-condição  |   |
-| Ponto de Inclusão | |
-| Ponto de exclusão|   |
+| Pós-condição  | Comunicar o controlador  |
+| Ponto de Inclusão |- |
+| Ponto de exclusão| -  |
 
 
 
@@ -61,8 +61,8 @@
 | Prioridades  | |
 | Pré-Condição | Não haver movimentação perto das portas  |
 | Pós-condição  |  Comunicar o controlador |
-| Ponto de Inclusão | |
-| Ponto de exclusão|   |
+| Ponto de Inclusão | -|
+| Ponto de exclusão|  - |
 
 
 | Identificação  | C005 |
@@ -72,8 +72,8 @@
 | Prioridades  | |
 | Pré-Condição |Ocorrer um incêndio|
 | Pós-condição  | Comunicar o controlador |
-| Ponto de Inclusão | |
-| Ponto de exclusão|   |
+| Ponto de Inclusão |- |
+| Ponto de exclusão|  -|
 
 | Identificação  | C006 |
 | ------------- | ------------- |
@@ -82,8 +82,8 @@
 | Prioridades  | |
 | Pré-Condição |Atingir o peso total para subir ou descer elevador  |
 | Pós-condição  | Comunicar o controlador |
-| Ponto de Inclusão | |
-| Ponto de exclusão|   |
+| Ponto de Inclusão | -|
+| Ponto de exclusão| -  |
 
 
 | Identificação  | C007 |
@@ -93,8 +93,8 @@
 | Prioridades  | |
 | Pré-Condição |Reconhecimento facial considerar passageiro vip |
 | Pós-condição  | Comunicar o controlador |
-| Ponto de Inclusão | |
-| Ponto de exclusão|   |
+| Ponto de Inclusão | - |
+| Ponto de exclusão|-|
 
 
 
@@ -108,38 +108,40 @@
 | Ponto de Inclusão | |
 | Ponto de exclusão|   |
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-| Identificação  | C001 |
+| Identificação  | C009 |
 | ------------- | ------------- |
-| Função | Funcionalidade que o passageiro tem ao solicitar o elevador  |
-| Atores  | Passageiro  |
+| Função | Funcionalidade que o controlador master tem em administrar o sistema  |
+| Atores  | Controlador master |
 | Prioridades  |Essencial  |
 | Pré-Condição |   |
 | Pós-condição  |   |
-| Fluxo Principal | Passageiro solicita elevador|
+| Fluxo Principal | Administra os controladores|
 |Fluxo Secundário [FS001] | Content Cell  |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
