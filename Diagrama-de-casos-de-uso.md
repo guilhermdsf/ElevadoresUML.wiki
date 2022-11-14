@@ -22,8 +22,9 @@
 | Prioridades  |Essencial  |
 | Pré-Condição |  Passageiro estar na frente do elevador |
 | Pós-condição  |Passageiro chegar no andar solicitado   |
-| Fluxo Principal | Passageiro solicita elevador|
-|Fluxo Secundário [FS001] | Content Cell  |
+| Ponto de Inclusão | |
+| Ponto de exclusão|   |
+
 
 
 
