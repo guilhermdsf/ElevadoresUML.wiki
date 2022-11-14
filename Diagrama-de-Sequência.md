@@ -19,7 +19,7 @@ Fechamento de portas:
 
 Encaminhamento para térreo
 
-![image](https://user-images.githubusercontent.com/78380697/201563763-25beda2f-57a1-4af6-b012-2815eb0a7da6.png)
+![image](https://user-images.githubusercontent.com/78380697/201574858-4b580551-ae5a-4552-b6c8-1e21e81a9891.png)
 
 
 Protocolo de emergência:
