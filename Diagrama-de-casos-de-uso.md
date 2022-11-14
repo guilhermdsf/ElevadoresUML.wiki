@@ -1,12 +1,12 @@
 # Atores do sistema 
 
-Passageiro: Usuário responsável em solicitar o elevador e utiliza-lo.
+**Passageiro:** Usuário responsável em solicitar o elevador e utiliza-lo.
 
-Sensor: Passa as informações necessárias para o controlador, com o objetivo de mostrar se o elevador está adequado para ser utilizado.
+**Sensor:** Passa as informações necessárias para o controlador, com o objetivo de mostrar se o elevador está adequado para ser utilizado.
 
-Controlador máster: Administra o sistema de controle.
+**Controlador máster:** Administra o sistema de controle.
 
-Controlador: Ativa os protocolos necessários para o elevador. 
+**Controlador:** Ativa os protocolos necessários para o elevador. 
 
 
 
