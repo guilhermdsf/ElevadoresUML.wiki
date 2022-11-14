@@ -17,5 +17,7 @@ Fechamento de portas:
 
 ![image](https://user-images.githubusercontent.com/78380697/201562477-bdb66183-8ca5-4ea9-b752-fecb5b3e65ad.png)
 
+Encaminhamento para térreo
 
+![image](https://user-images.githubusercontent.com/78380697/201563763-25beda2f-57a1-4af6-b012-2815eb0a7da6.png)
 
