@@ -30,7 +30,7 @@
 
 | Identificação  | C002 |
 | ------------- | ------------- |
-| Função |  |
+| Função |  Selecionar andar comum|
 | Atores  | Passageiro  |
 | Prioridades  |normal  |
 | Pré-Condição |  Passageiro estar dentro do elevador |
@@ -42,10 +42,10 @@
 
 | Identificação  | C003|
 | ------------- | ------------- |
-| Função |  |
+| Função | Função que o passageiro tem ao selecionar andar VIP |
 | Atores  | Passageiro  |
-| Prioridades  |normal  |
-| Pré-Condição |   |
+| Prioridades  | |
+| Pré-Condição | Passageiro ser reconhecido pelo reconhecimento facial e ser considerado VIP(C007)  |
 | Pós-condição  |   |
 | Ponto de Inclusão | |
 | Ponto de exclusão|   |
@@ -55,24 +55,63 @@
 
 | Identificação  | C004 |
 | ------------- | ------------- |
-| Função |  |
-| Atores  | Passageiro  |
-| Prioridades  |normal  |
-| Pré-Condição |   |
-| Pós-condição  |   |
+| Função | Funcionalidade que o sistema informa o fechamento das portas. |
+| Atores  | Sensor  |
+| Prioridades  | |
+| Pré-Condição | Não haver movimentação perto das portas  |
+| Pós-condição  |  Comunicar o controlador |
 | Ponto de Inclusão | |
 | Ponto de exclusão|   |
 
 
 | Identificação  | C005 |
 | ------------- | ------------- |
-| Função | Sistema informar o fechamento das portas |
+| Função |Funcionalidade que o sistema tem em encaminhar o elevador para o térreo |
 | Atores  | Sensor |
-| Prioridades  |alta |
-| Pré-Condição |Não haver nenhum tipo de movimentação perto da porta do elevador|
-| Pós-condição  |  Alertar o controlador |
+| Prioridades  | |
+| Pré-Condição |Ocorrer um incêndio|
+| Pós-condição  | Comunicar o controlador |
 | Ponto de Inclusão | |
 | Ponto de exclusão|   |
+
+| Identificação  | C006 |
+| ------------- | ------------- |
+| Função |Funcionalidade que o sistema tem de notificar que o peso do elevador foi excedido, tanto para descer quanto para subir |
+| Atores  | Sensor |
+| Prioridades  | |
+| Pré-Condição |Atingir o peso total para subir ou descer elevador  |
+| Pós-condição  | Comunicar o controlador |
+| Ponto de Inclusão | |
+| Ponto de exclusão|   |
+
+
+| Identificação  | C007 |
+| ------------- | ------------- |
+| Função |Funcionalidade que o sistema tem em definir se o passageiro é vip |
+| Atores  | Sensor |
+| Prioridades  | |
+| Pré-Condição |Reconhecimento facial considerar passageiro vip |
+| Pós-condição  | Comunicar o controlador |
+| Ponto de Inclusão | |
+| Ponto de exclusão|   |
+
+
+
+| Identificação  | C008 |
+| ------------- | ------------- |
+| Função |Funcionalidade que o sistema tem em ativar os protocolos de acordo com a necessidade solicitada |
+| Atores  | Controladores |
+| Prioridades  | |
+| Pré-Condição |Controlador máster liberar acesso para realizar os protocolos  |
+| Pós-condição  | |
+| Ponto de Inclusão | |
+| Ponto de exclusão|   |
+
+
+
+
+
+
 
 
 
