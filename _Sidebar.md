@@ -7,3 +7,4 @@
 * [Diagrama de atividades](https://github.com/guilhermdsf/ElevadoresUML/wiki/Diagrama-de-atividades)
 * [Diagrama de componentes](https://github.com/guilhermdsf/ElevadoresUML/wiki/Diagrama-de-componentes)
 * [Diagrama de implantação](https://github.com/guilhermdsf/ElevadoresUML/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
+* [Diagrama de implantação](https://github.com/guilhermdsf/ElevadoresUML/wiki/Casos-de-uso-cc001)
