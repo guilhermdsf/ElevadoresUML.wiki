@@ -17,12 +17,12 @@
 
 | Identificação  | C001 |
 | ------------- | ------------- |
-| Função | Funcionalida que o passageiro tem ao solicitar o elevador  |
+| Função | Funcionalidade que o passageiro tem ao solicitar o elevador  |
 | Atores  | Passageiro  |
-| Prioridades  | alta |
+| Prioridades  |  |
 | Pré-Condição |   |
-| Pós-condição  | Content Cell  |
-| Fluxo Principal | Tem como funcionalidade  |
+| Pós-condição  |   |
+| Fluxo Principal | Passageiro solicita elevador|
 |Fluxo Secundário [FS001] | Content Cell  |
 
 
