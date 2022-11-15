@@ -39,7 +39,7 @@ Selecionar andar comum:
 
 Selecionar andar VIP:
 
-![image](https://user-images.githubusercontent.com/78380697/202027623-d6edc4e2-a4d9-4d8b-b100-fca560c4cb3f.png)
+![image](https://user-images.githubusercontent.com/78380697/202037841-4f4a479c-b8f7-4ee0-b41c-a654941ff07d.png)
 
 
 
