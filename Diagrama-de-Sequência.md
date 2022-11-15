@@ -34,7 +34,7 @@ Protocolo de emergência:
 
 Selecionar andar comum:
 
-![image](https://user-images.githubusercontent.com/78380697/202016190-0b0f44d9-40b0-4cc7-9340-7f8ca33c5c78.png)
+![image](https://user-images.githubusercontent.com/78380697/202028179-6c4fe169-7067-449d-8d9b-b54d6d928bfa.png)
 
 
 Selecionar andar VIP:
