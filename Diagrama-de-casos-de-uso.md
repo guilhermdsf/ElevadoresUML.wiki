@@ -22,8 +22,8 @@
 | Prioridades  |Essencial  |
 | Pré-Condição |  Passageiro estar na frente do elevador |
 | Pós-condição  |Passageiro chegar no andar solicitado   |
-| Ponto de Inclusão |-|
-| Ponto de exclusão|-|
+| Fluxo principal  |   |
+
 
 
 
