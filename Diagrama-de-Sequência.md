@@ -1,21 +1,24 @@
 # Diagrama de Sequencia:
 
-Gerenciamento de Usuários: 
+**Gerenciamento de Usuários: **
 
 ![image](https://user-images.githubusercontent.com/78380697/201556776-f23be2c2-5f6c-465e-904c-1806e34820ad.png)
 
 
-Informar peso excedido:
+**Informar peso excedido:**
 
 ![image](https://user-images.githubusercontent.com/78380697/201557250-2608d375-019b-4d3c-8b1c-ca19b05b4e7d.png)
 
-Reconhecimento Facial
+**Reconhecimento Facial:**
 
 ![image](https://user-images.githubusercontent.com/78380697/201562039-0d2427f7-23f4-467b-8e1a-065b2899e6b4.png)
 
-Fechamento de portas:
+**Fechamento de portas:**
 
 ![image](https://user-images.githubusercontent.com/78380697/201562477-bdb66183-8ca5-4ea9-b752-fecb5b3e65ad.png)
+
+**Chamar elevador:**
+
 
 Encaminhamento para térreo
 
