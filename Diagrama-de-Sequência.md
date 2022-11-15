@@ -17,8 +17,6 @@
 
 ![image](https://user-images.githubusercontent.com/78380697/201562477-bdb66183-8ca5-4ea9-b752-fecb5b3e65ad.png)
 
-**Chamar elevador:**
-
 
 Encaminhamento para térreo
 
@@ -28,4 +26,10 @@ Encaminhamento para térreo
 Protocolo de emergência:
 
 ![image](https://user-images.githubusercontent.com/78380697/201574487-1db2f14a-fefd-4694-90db-aa2c6821308d.png)
+
+
+**Chamar elevador:**
+
+![image](https://user-images.githubusercontent.com/78380697/202004921-6cf459df-5e38-45c3-b74b-45ab139d7d1c.png)
+
  
