@@ -1,1 +1,1 @@
-![parte2alterada drawio (2)](https://user-images.githubusercontent.com/78380697/202035514-0237a7ed-adf4-4baf-a90d-e71ac9c8e332.png)
+![parte2alterada drawio (3)](https://user-images.githubusercontent.com/78380697/202035715-3aac6dc2-fe00-4a3d-8f5b-652a246b0af0.png)
