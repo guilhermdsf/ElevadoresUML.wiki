@@ -32,4 +32,9 @@ Protocolo de emergência:
 
 ![image](https://user-images.githubusercontent.com/78380697/202004921-6cf459df-5e38-45c3-b74b-45ab139d7d1c.png)
 
+Selecionar andar comum:
+
+![image](https://user-images.githubusercontent.com/78380697/202016190-0b0f44d9-40b0-4cc7-9340-7f8ca33c5c78.png)
+
+
  
