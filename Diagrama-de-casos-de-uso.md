@@ -44,7 +44,7 @@
 
 | Identificação  | C003|
 | ------------- | ------------- |
-| Função | Função que o passageiro tem ao selecionar andar VIP |
+| Função | Função que o passageiro tem ao selecionar o andar VIP |
 | Atores  | Passageiro  |
 | Prioridades  | |
 | Pré-Condição | Passageiro ser reconhecido pelo reconhecimento facial e ser considerado VIP(C007)  |
