@@ -29,7 +29,7 @@ C008:
 
 
 
-![parte1alterada2 0 drawio](https://user-images.githubusercontent.com/78380697/202056223-73d2b09e-983a-42b8-a571-83b9d49ff03e.png)
+![parte1alterada2 0 drawio (1)](https://user-images.githubusercontent.com/78380697/202056298-a2d782b8-cb04-44ae-818b-fac79dcee940.png)
 
 
 
