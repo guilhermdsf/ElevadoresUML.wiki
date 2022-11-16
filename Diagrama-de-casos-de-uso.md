@@ -136,7 +136,7 @@ C009:Registra os logs de acesso dos passageiros no edifício.
 | Função | Funcionalidade que o controlador master tem em administrar o sistema  |
 | Atores  | Controlador master |
 | Prioridades  |Essencial  |
-| Pré-Condição |   |
+| Pré-Condição | Controlador pedir acesso e permissão para realizar os protocolos  |
 | Pós-condição  |   |
 | Fluxo Principal | Administra os controladores|
 |Fluxo Secundário [FS001] | Content Cell  |
