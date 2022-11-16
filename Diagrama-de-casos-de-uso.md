@@ -24,9 +24,9 @@ C006: Alerta no elevador pois o peso recomendado foi ultrapassado.
 
 C007:  Reconhecimento facial solicitado ao escolher um andar restrito(VIP).
 
-C008: 
+C008: Ativa os protocolos de emergência com a autorização do controlador Master.
 
-
+C009:Registra os logs de acesso dos passageiros no edifício. 
 
 
 ![parte1alterada2 0 drawio (1)](https://user-images.githubusercontent.com/78380697/202056298-a2d782b8-cb04-44ae-818b-fac79dcee940.png)
