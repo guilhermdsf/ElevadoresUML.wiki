@@ -8,6 +8,26 @@
 
 **Controlador:** Ativa os protocolos necessários para o elevador. 
 
+# Casos de uso:
+
+C001: Passageiro solicita o chamado do elevador no andar em que se encontra.
+
+C002: Passageiro escolhe o andar comum do edifício e tem livre acesso.
+
+C003: Passageiro escolhe um andar VIP e para realizar o acesso será necessário utilizar o reconhecimento facial.
+
+C004: A porta do elevador fecha após não encontrar nenhum movimento perto da porta.
+
+C005: Encaminhamento para o térreo devido a um incêndio.
+
+C006: Alerta no elevador pois o peso recomendado foi ultrapassado.
+
+C007:  Reconhecimento facial solicitado ao escolher um andar restrito(VIP).
+
+C008: 
+
+
+
 
 ![parte2alterada drawio](https://user-images.githubusercontent.com/78380697/202011498-9543adfc-fdaa-40c3-923c-ce39d9258788.png)
 
